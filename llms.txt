@@ -1,0 +1,105 @@
+# Kinshuk Sarabhai
+
+> Machine Learning Engineering Manager at InStore.ai, scaling ML pipelines and leading a team. Over a decade of experience building computer vision and machine learning systems.
+
+Personal site of Kinshuk Sarabhai: professional background, a blog, a book on investigating the mind through meditation, and background notes on yoga, meditation and Indian spiritual traditions.
+
+## About
+
+- [Home](https://kinshuksarabhai.github.io/): Bio and overview
+- [Experience](https://kinshuksarabhai.github.io/experience/): Work history in machine learning and computer vision
+- [Resume (PDF)](https://kinshuksarabhai.github.io/kinshuk-resume.pdf)
+
+## Book: Consciousness, Investigated
+
+A book on investigating the mind through meditation: what experience is made of, a daily practice to explore it, the stages of progress the traditions describe, and the old stories that tell the same map.
+
+- [Contents](https://kinshuksarabhai.github.io/consciousness/)
+
+### Introduction
+
+- [Consciousness, Investigated](https://kinshuksarabhai.github.io/consciousness/consciousness-investigated/): What this book is for, how it is built (the Map, the Method, Progress, the Map in Story), and how to read it: one minute to start.
+
+### Part I: The Map
+
+- [Chapter 1: Layers of Reality as We Know It](https://kinshuksarabhai.github.io/consciousness/the-four-layers-of-reality/): Matter, energy, information and consciousness: one event described four ways, the same four layers in a person, and the difference between what is received and what is inferred.
+- [Chapter 2: The Observer and the Gates](https://kinshuksarabhai.github.io/consciousness/the-observer-and-the-observed/): Whatever is observed is not the one observing it; how an event comes in through the senses and passes through the mind; and how to step back from a thought.
+- [Chapter 3: Stilling the Waves of the Mind](https://kinshuksarabhai.github.io/consciousness/the-lake-of-the-mind/): Each movement of the mind leaves a trace, traces become tendencies, and a settled mind shows what the movement was covering. How to work with both.
+- [Chapter 4: Freedom and What Binds](https://kinshuksarabhai.github.io/consciousness/cause-and-effect/): The goal the contemplative traditions name freedom or liberation, and the three things that stand in its way: conditioning, karma and identification.
+
+### Part II: The Method
+
+- [Chapter 5: Mindfulness of Breathing](https://kinshuksarabhai.github.io/consciousness/a-general-practice/): The method of Part II: one daily sitting practice built on mindfulness of breathing (anapanasati), how to sit, settle and close, how to learn from each session, and other body-based practices it connects to.
+- [Chapter 6: Attention and Awareness](https://kinshuksarabhai.github.io/consciousness/attention-and-awareness/): What happens inside the daily session: attention that picks out, peripheral awareness that takes in the whole, how a lapse runs, and how to work with forgetting, distraction, dullness and agitation.
+- [Chapter 7: From Calm to Insight](https://kinshuksarabhai.github.io/consciousness/calm-and-insight/): Where the daily session leads: building concentration on the breath until attention stays and the mind settles into calm (shamatha), then using that steadiness for insight (vipassana) into what binds.
+- [Chapter 8: Supporting the Practice: Raja Yoga](https://kinshuksarabhai.github.io/consciousness/supporting-the-practice/): Raja Yoga's eight limbs as supports for the daily session: what to bring to the cushion, how to sit and breathe, and how the Yoga Sutras name the same obstacles.
+- [Chapter 9: Mantra in the Practice: Tantra](https://kinshuksarabhai.github.io/consciousness/mantra-in-the-practice/): How a mantra helps the daily session: it occupies inner speech, rides on the breath, moves from spoken to silent, and carries meaning and feeling. When to use it, and how.
+- [Chapter 10: A Form for the Eye: Yantra](https://kinshuksarabhai.github.io/consciousness/a-form-for-the-eye/): Why a visual object helps a mind that thinks in pictures, what a yantra is, and how its design leads attention inward to a single point.
+- [Chapter 11: Form and Quality: The Deity](https://kinshuksarabhai.github.io/consciousness/form-and-quality/): A form that carries a quality: a deity, or any admired figure, chosen so that each return cultivates that quality. Why it works, how to practise it, and why the form is let go at the end.
+- [Chapter 12: Many Doors: Vijnana Bhairava Tantra](https://kinshuksarabhai.github.io/consciousness/many-doors/): Breath and mantra are two meditation objects among many. The Vijnana Bhairava Tantra's 112 methods show the range: breath, sound, the senses, space, the gap between thoughts, emotion and the edges of everyday life.
+
+### Part III: Progress
+
+- [Chapter 13: Signs of Progress](https://kinshuksarabhai.github.io/consciousness/signs-of-progress/): How to tell whether the practice is working: markers to check in the day and in the notes, and how to read the traditions' stages of progress that follow, as orientation rather than targets.
+- [Chapter 14: Stages of Calm: Absorption](https://kinshuksarabhai.github.io/consciousness/stages-of-calm/): Where concentration leads when it keeps deepening: the stages of attention, the sign and the threshold of absorption, the jhanas of the Pali discourses and the samadhis of the Yoga Sutras.
+- [Chapter 15: Stages of Insight](https://kinshuksarabhai.github.io/consciousness/stages-of-insight/): How insight deepens: what it looks at (the three characteristics), the sequence of knowledges reported in Burmese insight practice, the bright and hard phases along the way, and equanimity.
+- [Chapter 16: The Centres: Chakras](https://kinshuksarabhai.github.io/consciousness/the-centres/): The yogic account of the subtle body: life-force (prana), the channels it moves in, the six centres along the central channel and the lotus above them, the coiled power at the base, and the signs the yoga texts report.
+- [Chapter 17: The Three Knots: Granthis](https://kinshuksarabhai.github.io/consciousness/the-three-knots/): The three knots of the yogic body, of Brahma, Vishnu and Rudra: where the texts place them, what each one binds (the pull to acquire, to hold on, and to push away), how a knot loosens, and the stages of inner sound in which the Hatha Yoga Pradipika says they are pierced.
+- [Chapter 18: Experiences and Difficulties](https://kinshuksarabhai.github.io/consciousness/side-effects-powers-and-difficulties/): What practitioners commonly report along the way, from lights and currents to fear and thin sleep; how to read it in plain words, why not to chase powers, and when to scale back.
+- [Chapter 19: Where It Leads](https://kinshuksarabhai.github.io/consciousness/the-four-states/): Waking, dream, deep sleep and the fourth; how desire, in the traditions' account, takes new bodies and how its ending ends the round; where the traditions agree and disagree about the end of the path; and the question the book began with: who is listening?
+
+### Part IV: The Map in Story
+
+- [Chapter 20: The Gods as Qualities](https://kinshuksarabhai.github.io/consciousness/the-gods-as-qualities/): Every god and every character in the Hindu stories is a quality given a form. Why the traditions say the gods are one, how to read a figure from what it holds, rides and does, and a practice of finding a figure's quality in oneself.
+- [Chapter 21: The Ramayana as Awakening](https://kinshuksarabhai.github.io/consciousness/the-ramayana-as-awakening/): The story of Rama and Sita read as the traditions have read it: consciousness and its power separated by the ego, and reunited. The story in brief, the readings of the Adhyatma Ramayana and Tulsidas, the kundalini reading Robert Svoboda gives, and a practice of catching the golden deer.
+- [Chapter 22: The Mahabharata as the Inner Battle](https://kinshuksarabhai.github.io/consciousness/the-mahabharata-as-the-inner-battle/): The great war of the Mahabharata read as the Bhagavad Gita invites: the body as the field, the senses and habits as the armies, the witness as the charioteer. The story in brief, Yogananda's reading of the Pandavas as the five centres of the spine, and a practice of letting the charioteer take the reins.
+
+### Appendices
+
+- [Appendix A: The Practice Course](https://kinshuksarabhai.github.io/consciousness/the-practice-course/): The twenty-five practices of the book in reading order, from short attention exercises to the daily session and its supports.
+- [Appendix B: Glossary](https://kinshuksarabhai.github.io/consciousness/glossary/): The terms the book uses, in the order they are introduced, each with a one-line meaning and the chapter that explains it.
+- [Appendix C: Sources](https://kinshuksarabhai.github.io/consciousness/book-sources/): The texts and studies the book cites, gathered chapter by chapter.
+- [Appendix D: Recommended Reading](https://kinshuksarabhai.github.io/consciousness/recommended-reading/): The books most worth reading next, grouped by what they help with, with the chapters each one supports.
+- [Appendix E: Reading Sanskrit](https://kinshuksarabhai.github.io/consciousness/reading-sanskrit/): Sanskrit as a language whose meanings can be inferred: every letter of the alphabet with its meaning, as the one-syllable dictionaries and the Tantric tradition give it, common words read from their parts, and the letters as powers on the centres, in seed syllables and in the four levels of speech.
+
+## Spirituality notes
+
+Background notes on yoga, meditation, the texts, the gods and the epics; the book at /consciousness links into them.
+
+### Practice
+
+From Patanjali's eight limbs to the 7-stage process of awakening.
+
+- [Raja Yoga](https://kinshuksarabhai.github.io/spirituality/raja-yoga/): Patanjali's eight-limbed Ashtanga Yoga path and its goal (Samadhi and Kaivalya), framed through Swami Vivekananda's 1896 commentary on Raja Yoga.
+- [Shamatha and Vipassana](https://kinshuksarabhai.github.io/spirituality/shamatha-and-vipassana/): The Buddha's twin-winged path of calm abiding (Shamatha) and insight (Vipassana) across Sila, Samadhi, and Panna—with S. N. Goenka's teaching tradition, Attention vs. Awareness, and the 10 stages from The Mind Illuminated.
+- [Vijnana Bhairava Tantra and Kashmir Shaivism](https://kinshuksarabhai.github.io/spirituality/vijnana-bhairava-tantra-and-kashmir-shaivism/): Non-dual Trika Shaivism (Shiva–Shakti, Spanda, Pratyabhijna, the Four Upayas) and the 112 direct experiential portals of the Vijnana Bhairava Tantra—bridged with Raja Yoga and Vipassana.
+- [Kundalini and Kriya Yoga Process](https://kinshuksarabhai.github.io/spirituality/kundalini-and-kriya-yoga-process/): A common 7-stage reference model of Kundalini and Kriya Yoga—explained on its own yogic terms and mapped directly onto both the Ramayana and Mahabharata.
+- [Four Paths of Yoga](https://kinshuksarabhai.github.io/spirituality/four-paths-of-yoga/): The four classical approaches to liberation—Gyan (Jnana), Bhakti, Karma, and Kriya Yoga—mapping intellect, heart, action, and vital energy toward the dissolution of ego.
+
+### Sanatan Dharma
+
+The scriptures, the science of time, and the gods behind the practice.
+
+- [Vedas and Vedic Literature](https://kinshuksarabhai.github.io/spirituality/vedas-and-vedic-literature/): Complete map of Vedic and post-Vedic literature—the Shruti tree (four Vedas and their four layers including the Upanishads), the six Vedangas (including Jyotisha), Upavedas, Itihasas, 18 Mahapuranas, and the six Darshanas.
+- [Jyotish and the Navagrahas](https://kinshuksarabhai.github.io/spirituality/jyotish-and-the-navagrahas/): Jyotish Shastra ("science of light") as the Eyes of the Veda—its three branches, astronomical chart framework (Rashis, Nakshatras, Bhavas, Dashas), and the mythic and yogic symbolism of all nine Navagrahas.
+- [Deities](https://kinshuksarabhai.github.io/spirituality/devatas/): What the gods are, why there are many, and three ways to read any of them — as a power in the cosmos, as someone to worship, and as a faculty within us.
+- [Tridev, Families and Cosmic Beings Symbology](https://kinshuksarabhai.github.io/spirituality/tridev-families-and-cosmic-beings-symbology/): One-word psychological and yogic keys for the Tridev, Tridevi, their divine families, and cosmic beings (Devas, Asuras, Rakshasas, Rishis, Nagas, Yakshas, Gandharvas).
+
+### Epics
+
+The Ramayana and Mahabharata read as maps of the same inner process.
+
+- [Ramayana — Who's Who](https://kinshuksarabhai.github.io/spirituality/ramayana-whos-who/): Meet the people of the Ramayana and how they are related, before reading the story.
+- [Ramayana as Kundalini Jagaran](https://kinshuksarabhai.github.io/spirituality/ramayana-as-kundalini-jagaran/): The unified, conflict-free Ramayana story mapped step-by-step onto the yogic process of Pratyahara, Prana awakening, Kundalini Jagaran, and Sahasrara union.
+- [Ramayana Characters and Symbology](https://kinshuksarabhai.github.io/spirituality/ramayana-characters-and-symbology/): A unified, literature-backed symbolic reading of the Ramayana drawing on Robert Svoboda's Esoteric Ramayana, the Adhyatma Ramayana, and Vedantic commentaries.
+- [Mahabharata — Who's Who](https://kinshuksarabhai.github.io/spirituality/mahabharata-whos-who/): Meet the people of the Mahabharata and how they are related, before reading the story.
+- [Mahabharata as Kundalini Yoga](https://kinshuksarabhai.github.io/spirituality/mahabharata-as-kundalini-yoga/): The Mahabharata plot mapped step-by-step onto Kundalini Yoga and Kriya Yoga—reclaiming the five spinal chakras (Pandavas) and uniting Kundalini Shakti (Draupadi) under Witness Consciousness (Krishna).
+- [Mahabharata Characters and Symbology](https://kinshuksarabhai.github.io/spirituality/mahabharata-characters-and-symbology/): Literature-backed yogic symbolism of the Mahabharata—mapping the five Pandavas to the five spinal chakras, Draupadi to Kundalini Shakti, and Kurukshetra to the inner battlefield (drawing on Paramahansa Yogananda's God Talks with Arjuna).
+- [Epic Family Trees and Symbolic Coherence](https://kinshuksarabhai.github.io/spirituality/epic-family-trees-and-symbolic-coherence/): Testing whether parent-child relationships in the Ramayana and Mahabharata align coherently with their yogic and symbolic mappings.
+
+### Reference
+
+Glossary and sources.
+
+- [Yogic Vocabulary and the Enlightenment Process](https://kinshuksarabhai.github.io/spirituality/yogic-vocabulary-and-the-enlightenment-process/): Essential Sanskrit and yogic terminology—prana, vayus, nadis, chakras, kundalini, gunas, and stages of inner transformation—explained independently of epics.
+- [Sources and References](https://kinshuksarabhai.github.io/spirituality/sources-and-references/): Primary scriptures, esoteric commentaries, and comparative traditions underlying the Ramayana, Mahabharata, and Kundalini / Kriya Yoga notes.
